@@ -86,7 +86,7 @@
     n2:hasPostcode "1010";
     n2:hasRegion "Wien"@de, "Vienna"@en;
     n2:hasTitle "ARCHE"@en;
-    n2:hasUpdatedDate "2026-11-19T08:59:17.200368"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    n2:hasUpdatedDate "2026-11-24T11:02:06.793002"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
     n2:hasUpdatedRole "init";
     n2:hasUrl "https://arche.acdh.oeaw.ac.at/browser/"^^<http://www.w3.org/2001/XMLSchema#anyURI>;
     n2:isMemberOf <https://arche.acdh.oeaw.ac.at/api/48505>.
@@ -118,7 +118,7 @@
     n2:hasPostcode "1010";
     n2:hasRegion "Wien"@de, "Vienna"@en;
     n2:hasTitle "Österreichische Akademie der Wissenschaften"@de, "Austrian Academy of Sciences"@en;
-    n2:hasUpdatedDate "2026-11-19T08:59:16.072234"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    n2:hasUpdatedDate "2026-11-24T11:02:05.589391"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
     n2:hasUpdatedRole "init".
 <https://arche.acdh.oeaw.ac.at/api/22065> a n2:Place;
     n2:aclRead "public";
@@ -183,7 +183,7 @@
     n2:hasPostcode "1010";
     n2:hasRegion "Wien"@de, "Vienna"@en;
     n2:hasTitle "Österreichisches Archäologisches Institut | Österreichische Akademie der Wissenschaften"@de, "Austrian Archaeological Institute | Austrian Academy of Sciences"@en;
-    n2:hasUpdatedDate "2026-11-19T08:59:16.834562"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    n2:hasUpdatedDate "2026-11-24T11:02:06.767756"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
     n2:hasUpdatedRole "init";
     n2:isMemberOf <https://arche.acdh.oeaw.ac.at/api/21003>.
 <https://arche.acdh.oeaw.ac.at/api/46850> a n2:Place;
@@ -198,7 +198,7 @@
     n2:hasLongitude "16.37169"^^<http://www.w3.org/2001/XMLSchema#float>;
     n2:hasNonLinkedIdentifier "Legalkraus-Id: pmb50";
     n2:hasTitle "Wien"@de, "Vienna"@en, "Wien"@und;
-    n2:hasUpdatedDate "2026-11-19T08:59:08.081671"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    n2:hasUpdatedDate "2026-11-24T11:02:05.522263"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
     n2:hasUpdatedRole "init";
     n2:hasWKT "POLYGON((16.17214967496693 48.330386951958005,16.596496598795056 48.330386951958005,16.596496598795056 48.101623224512316,16.17214967496693 48.101623224512316,16.17214967496693 48.330386951958005))".
 <https://arche.acdh.oeaw.ac.at/api/48508> n16:source "CLARIN";
@@ -409,7 +409,7 @@
     n2:hasPostcode "1010";
     n2:hasRegion "Wien"@de, "Vienna"@en;
     n2:hasTitle "Seta Štuhec"@und;
-    n2:hasUpdatedDate "2026-11-19T08:59:18.528152"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    n2:hasUpdatedDate "2026-11-24T11:02:09.544125"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
     n2:hasUpdatedRole "init";
     n2:isMemberOf <https://arche.acdh.oeaw.ac.at/api/48505>.
 <https://arche.acdh.oeaw.ac.at/api/75187> a n2:Person;
@@ -754954,17 +754954,16 @@
     n2:hasPersonalTitle "Dr.";
     n2:hasTitle "Georg Tiefengraber"@und;
     n2:hasIdentifier <https://orcid.org/0000-0002-1800-6684>, <https://arche.acdh.oeaw.ac.at/api/1756785>;
-    n2:hasUpdatedRole "init";
-    n2:hasLastName "Tiefengraber"@und;
+    n2:aclRead "sstuhec";
+    n2:aclWrite "sstuhec";
+    n2:createdBy "sstuhec";
+    n2:hasAvailableDate "2025-02-14T21:57:12+0000"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
     n2:hasFirstName "Georg"@und;
     
-    n2:createdBy "sstuhec";
-    
-    n2:aclRead "sstuhec";
-    n2:hasAvailableDate "2025-02-14T21:57:12+0000"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    n2:hasLastName "Tiefengraber"@und;
     n2:hasTitle "Georg Tiefengraber"@und;
-    n2:aclWrite "sstuhec";
-    n2:hasUpdatedDate "2025-05-28T13:15:47.981066"^^<http://www.w3.org/2001/XMLSchema#dateTime>.
+    n2:hasUpdatedDate "2025-05-28T13:15:47.981066"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    n2:hasUpdatedRole "init".
 
 <https://arche.acdh.oeaw.ac.at/api/46220> a n2:Person;
     n2:hasFirstName "Alice"@und;
@@ -754974,20 +754973,19 @@
     n2:hasEmail "alice.waldner@oeai.at";
     n2:isMemberOf <https://arche.acdh.oeaw.ac.at/api/37483>;
     n2:hasIdentifier <https://id.acdh.oeaw.ac.at/awaldner>, <http://viaf.org/viaf/317123161>, <https://orcid.org/0000-0002-6749-4493>, <https://arche.acdh.oeaw.ac.at/api/46220>;
-    n2:hasPersonalTitle "Mag. Dr.";
-    n2:hasUpdatedDate "2020-02-20T17:45:05.673Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
-    n2:isMemberOf <https://arche.acdh.oeaw.ac.at/api/37483>;
     n2:aclRead "public";
-    n2:hasTitle "Alice Waldner"@und;
+    n2:createdBy "admin";
+    n2:hasAvailableDate "2018-12-14T10:44:01.644Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    n2:hasBinaryUpdatedRole "admin";
+    n2:hasEmail "alice.waldner@oeai.at";
+    n2:hasFirstName "Alice"@und;
     
     n2:hasLastName "Waldner"@und;
-    n2:hasFirstName "Alice"@und;
-    n2:hasAvailableDate "2018-12-14T10:44:01.644Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
-    
-    n2:hasBinaryUpdatedRole "admin";
+    n2:hasPersonalTitle "Mag. Dr.";
+    n2:hasTitle "Alice Waldner"@und;
+    n2:hasUpdatedDate "2020-02-20T17:45:05.673Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
     n2:hasUpdatedRole "admin";
-    n2:hasEmail "alice.waldner@oeai.at";
-    n2:createdBy "admin".
+    n2:isMemberOf <https://arche.acdh.oeaw.ac.at/api/37483>.
 
 <https://arche.acdh.oeaw.ac.at/api/48505> a n2:Organisation;
     n2:hasTitle "Austrian Centre for Digital Humanities and Cultural Heritage"@en;
@@ -754997,23 +754995,22 @@
     n2:hasUrl "https://www.oeaw.ac.at/acdh";
     n2:isMemberOf <https://arche.acdh.oeaw.ac.at/api/21003>;
     n2:hasIdentifier <https://arche.acdh.oeaw.ac.at/api/48505>, <https://d-nb.info/gnd/1123037736>, <https://id.acdh.oeaw.ac.at/acdh>, <http://viaf.org/viaf/6515148451584915970000>, <https://ror.org/054w9k714>, <https://id.acdh.oeaw.ac.at/acdh-oeaw>;
-    n2:createdBy "admin";
-    n2:hasRegion "Wien"@de, "Vienna"@en;
     n2:aclRead "public";
-    
-    n2:hasCountry "Austria"@en, "Österreich"@de;
-    n2:hasBinaryUpdatedRole "admin";
-    n2:hasUpdatedDate "2026-11-19T08:59:08.650347"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
-    n2:hasPostcode "1010";
-    n2:hasCity "Wien"@de, "Vienna"@en;
+    n2:createdBy "admin";
     n2:hasAddressLine1 "Bäckerstraße 13";
-    n2:isMemberOf <https://arche.acdh.oeaw.ac.at/api/21003>;
-    
-    n2:hasAvailableDate "2017-12-16T16:17:30.92Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
-    n2:hasEmail "ACDH-Office@oeaw.ac.at";
-    n2:hasTitle "Austrian Centre for Digital Humanities"@en;
     n2:hasAlternativeTitle "ACDH"@en;
-    n2:hasUpdatedRole "init".
+    n2:hasAvailableDate "2017-12-16T16:17:30.92Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    n2:hasBinaryUpdatedRole "admin";
+    n2:hasCity "Wien"@de, "Vienna"@en;
+    n2:hasCountry "Österreich"@de, "Austria"@en;
+    n2:hasEmail "ACDH-Office@oeaw.ac.at";
+    
+    n2:hasPostcode "1010";
+    n2:hasRegion "Wien"@de, "Vienna"@en;
+    n2:hasTitle "Austrian Centre for Digital Humanities"@en;
+    n2:hasUpdatedDate "2026-11-24T11:02:05.544772"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    n2:hasUpdatedRole "init";
+    n2:isMemberOf <https://arche.acdh.oeaw.ac.at/api/21003>.
 
 <https://arche.acdh.oeaw.ac.at/api/41760> a n2:Organisation;
     n2:hasTitle "Universität Wien"@de;
@@ -755021,21 +755018,21 @@
     n2:hasCity "Wien"@de;
     n2:hasCountry "Österreich"@de;
     n2:hasUrl "https://www.univie.ac.at";
-    n2:hasIdentifier <https://arche.acdh.oeaw.ac.at/api/41760>, <https://d-nb.info/gnd/2024703-5>, <http://www.wikidata.org/entity/Q165980>, <https://ror.org/03prydq77>, <https://id.acdh.oeaw.ac.at/universitaet-wien>, <https://sws.geonames.org/6354993/>, <https://d-nb.info/gnd/4192690-0>, <https://isni.org/isni/0000000122861424>, <http://id.loc.gov/rwo/agents/n80126255>, <http://viaf.org/viaf/131901031>, <https://d-nb.info/gnd/108619344X>, <https://d-nb.info/gnd/1065432089>;
-    n2:hasPostcode "1010";
-    
-    n2:hasTitle "Universität Wien "@de, "Universität Wien"@und;
-    n2:hasCountry "Österreich"@de, "Austria"@en;
-    n2:createdBy "admin";
-    n2:hasRegion "Wien"@de, "Vienna"@en;
-    n2:hasBinaryUpdatedRole "admin";
-    n2:hasAddressLine1 "Universitätsring 1";
+    n2:hasIdentifier <https://arche.acdh.oeaw.ac.at/api/41760>, <https://d-nb.info/gnd/2024703-5>, <http://www.wikidata.org/entity/Q165980>, <https://ror.org/03prydq77>, <http://id.loc.gov/rwo/agents/n80126255>, <http://viaf.org/viaf/131901031>, <https://d-nb.info/gnd/1065432089>, <https://d-nb.info/gnd/108619344X>, <https://d-nb.info/gnd/4192690-0>, <https://id.acdh.oeaw.ac.at/universitaet-wien>, <https://isni.org/isni/0000000122861424>, <https://sws.geonames.org/6354993/>;
     n2:aclRead "public";
+    n2:createdBy "admin";
+    n2:hasAddressLine1 "Universitätsring 1";
     n2:hasAvailableDate "2017-10-16T12:22:57.108Z"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    n2:hasBinaryUpdatedRole "admin";
     n2:hasCity "Wien"@de, "Vienna"@en;
-    n2:hasUrl "https://www.univie.ac.at"^^<http://www.w3.org/2001/XMLSchema#anyURI>;
+    n2:hasCountry "Österreich"@de, "Austria"@en;
+    
+    n2:hasPostcode "1010";
+    n2:hasRegion "Wien"@de, "Vienna"@en;
+    n2:hasTitle "Universität Wien "@de, "Universität Wien"@und;
+    n2:hasUpdatedDate "2023-03-28T09:17:52.008241"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
     n2:hasUpdatedRole "sstuhec";
-    n2:hasUpdatedDate "2023-03-28T09:17:52.008241"^^<http://www.w3.org/2001/XMLSchema#dateTime>.
+    n2:hasUrl "https://www.univie.ac.at"^^<http://www.w3.org/2001/XMLSchema#anyURI>.
 
 <https://arche.acdh.oeaw.ac.at/api/504765> a n2:Organisation;
     n2:hasTitle "Ludwig Boltzmann Gesellschaft"@de;
@@ -755043,21 +755040,20 @@
     n2:hasCity "Wien"@de;
     n2:hasCountry "Österreich"@de;
     n2:hasUrl "https://lbg.ac.at";
-    n2:hasIdentifier <https://arche.acdh.oeaw.ac.at/api/504765>, <https://d-nb.info/gnd/1024204324>, <http://www.wikidata.org/entity/Q1874246>, <https://ror.org/01y0m6940>, <https://id.acdh.oeaw.ac.at/lbg>, <http://id.loc.gov/rwo/agents/no2006091207>, <https://isni.org/isni/0000000108606806>, <https://d-nb.info/gnd/1090617771>;
+    n2:hasIdentifier <https://arche.acdh.oeaw.ac.at/api/504765>, <https://d-nb.info/gnd/1024204324>, <http://www.wikidata.org/entity/Q1874246>, <https://ror.org/01y0m6940>, <http://id.loc.gov/rwo/agents/no2006091207>, <https://d-nb.info/gnd/1090617771>, <https://id.acdh.oeaw.ac.at/lbg>, <https://isni.org/isni/0000000108606806>;
+    n2:aclRead "sstuhec";
     n2:aclWrite "sstuhec";
-    n2:hasEmail "office@lbg.ac.at";
-    n2:hasRegion "Vienna"@en, "Wien"@de;
-    
-    
-    n2:hasUrl "https://lbg.ac.at"^^<http://www.w3.org/2001/XMLSchema#anyURI>;
-    n2:hasAvailableDate "2023-03-28T09:17:51.614239"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
-    n2:hasCountry "Austria"@en, "Österreich"@de;
+    n2:createdBy "sstuhec";
     n2:hasAddressLine1 "Nußdorfer Straße 64";
     n2:hasAddressLine2 "6. Stock";
+    n2:hasAvailableDate "2023-03-28T09:17:51.614239"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
+    n2:hasCity "Wien"@de, "Vienna"@en;
+    n2:hasCountry "Österreich"@de, "Austria"@en;
+    n2:hasEmail "office@lbg.ac.at";
+    
     n2:hasPostcode "1090";
+    n2:hasRegion "Wien"@de, "Vienna"@en;
     n2:hasTitle "Ludwig Boltzmann Gesellschaft"@de;
-    n2:createdBy "sstuhec";
+    n2:hasUpdatedDate "2023-03-28T09:17:51.614239"^^<http://www.w3.org/2001/XMLSchema#dateTime>;
     n2:hasUpdatedRole "sstuhec";
-    n2:hasCity "Vienna"@en, "Wien"@de;
-    n2:aclRead "sstuhec";
-    n2:hasUpdatedDate "2023-03-28T09:17:51.614239"^^<http://www.w3.org/2001/XMLSchema#dateTime>.
+    n2:hasUrl "https://lbg.ac.at"^^<http://www.w3.org/2001/XMLSchema#anyURI>.
