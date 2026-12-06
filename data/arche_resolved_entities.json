@@ -3,7 +3,7 @@
     "total_persons": 23,
     "total_organisations": 12,
     "source": "ARCHE RDF TTL 2026",
-    "generated_at": "2026-11-29T09:33:51Z"
+    "generated_at": "2026-12-06T09:34:22Z"
   },
   "persons": {
     "10238": {
@@ -559,7 +559,7 @@
       "url": "https://www.oeaw.ac.at/acdh",
       "parent_org_id": "21003",
       "wikidata": null,
-      "ror": "https://ror.org/054w9k714",
+      "ror": "https://ror.org/028bsh698",
       "uri": "https://arche.acdh.oeaw.ac.at/api/48505"
     },
     "41760": {

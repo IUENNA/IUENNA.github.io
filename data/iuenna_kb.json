@@ -237529,7 +237529,7 @@
       "color": "#990000"
     },
     {
-      "id": "lod_ror_054w9k714",
+      "id": "lod_ror_028bsh698",
       "label": "ROR: ACDH-CH",
       "type": "authority",
       "type_label": "Normdaten / ROR",
@@ -237588,7 +237588,7 @@
     "canonical_graph": "data/arche_graph.json",
     "graph_audit": "data/arche_graph_audit.json",
     "audit_status": "pass",
-    "audit_generated_at": "2026-11-29T09:34:09Z",
+    "audit_generated_at": "2026-12-06T09:34:34Z",
     "graph_nodes": 21332,
     "graph_edges": 282116,
     "arche_backed_graph_entities": 21066,
